@@ -2,6 +2,10 @@
 
 A classic two-player Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
+## 🎮 Game Preview
+
+\<p align="center">   \<img src="xo-arena.png" alt="XO Arena Gameplay" width="700"> \</p>
+
 ## ✨ Features
 
 - Two-player gameplay
@@ -20,10 +24,13 @@ A classic two-player Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 ## 🚀 Getting Started
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/arifansarii/XO-Arena.git
    ```
+
 2. Open the project folder.
+
 3. Run `index.html` in your web browser.
 
 ## 📁 Project Structure
@@ -32,7 +39,8 @@ A classic two-player Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 XO-Arena/
 ├── index.html
 ├── style.css
-└── index.js
+├── index.js
+└── xo-arena.png
 ```
 
 ## 👨‍💻 Author
