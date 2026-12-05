@@ -4,7 +4,7 @@ A classic two-player Tic-Tac-Toe game built using HTML, CSS, and JavaScript.
 
 ## 🎮 Game Preview
 
-\<p align="center">   \<img src="xo-arena.png" alt="XO Arena Gameplay" width="700"> \</p>
+![XO Arena Gameplay](./xo-arena.png)
 
 ## ✨ Features
 
